@@ -1,0 +1,36 @@
+/*---Bộ phận hỗ trợ---*/
+#ho-tro {
+    background-color: #29648A;
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+#ho-tro h1 {
+    color: white;
+    margin-bottom: 40px;
+}
+
+#chuc-nang div {
+    background: none;
+    border: none;
+    color: white;
+    transition: color 0.2s;
+}
+
+#chuc-nang div:hover {
+    color: #A7FFEB;
+    cursor: pointer;
+}
+
+#chuc-nang i {
+    font-size: 150px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#ho-tro h3 {
+    margin-top: 40px;
+}
+
+/*---Bộ phận hỗ trợ---*/

@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ Hàng - TechMobile</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/giohang.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center mb-4" style="color: #2E9CCA;">🛒 TechMobile</h1>
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>📝 Thông Tin Liên Hệ</h5>
+            </div>
+            <div class="card-body">
+                <form id="contactForm">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Họ và tên</label>
+                            <input type="text" class="form-control" id="fullName" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Số điện thoại</label>
+                            <input type="tel" class="form-control" id="phone" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Tỉnh/Thành</label>
+                            <select class="form-select" id="state" required>
+                                <option value="">Chọn tỉnh/thành</option>
+                                <option value="HN">Hà Nội</option>
+                                <option value="HCM">TP. Hồ Chí Minh</option>
+                                <option value="DN">Đà Nẵng</option>
+                                <option value="HP">Hải Phòng</option>
+                                <option value="CT">Cần Thơ</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Địa chỉ</label>
+                            <input type="text" class="form-control" id="address" required>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="card mb-4">
+            <h5 class="card-header">🛍️ Sản Phẩm Của Bạn</h5>
+            <div class="card-body">
+                <table class="table">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Sản phẩm</th>
+                            <th>Giá</th>
+                            <th>Số lượng</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cartTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+        <div class="card mb-4">
+            <div class="card-body">
+                <div class="d-flex justify-content-between">
+                    <h5>Tổng cộng:</h5>
+                    <h5 class="text-primary" id="total">0 đồng</h5>
+                </div>
+            </div>
+        </div>
+        <div class="text-center">
+            <button class="btn btn-outline-primary" onclick="continueShoppings()">
+                🛍️ Tiếp tục mua sắm
+            </button>
+            <button class="btn btn-success" onclick="completeOrder()">
+                ✅ Xác nhận đặt hàng
+            </button>
+        </div>
+    </div>
+
+    <script src="js/giohang.js"></script>
+</body>
+</html>

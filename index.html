@@ -1,0 +1,384 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Tech Mobile | Trang chủ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+            crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/Hearder.css">
+    <link rel="stylesheet" href="css/Banner.css">
+    <link rel="stylesheet" href="css/SP_NoiBat.css">
+    <link rel="stylesheet" href="css/SP_KhuyenMai.css">
+    <link rel="stylesheet" href="css/BoPhanHoTro.css">
+    <link rel="stylesheet" href="css/Footer.css">
+    <style>
+        body {
+            background-color: #464866;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <nav id="menu" class="navbar navbar-expand">
+        <div class="container-fluid">
+            <div id="logo">TechMobile</div>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active ms-5" aria-current="true" href="HomePage.html">TRANG CHỦ</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">SẢN PHẨM</a>
+                        <ul class="dropdown-menu ">
+                            <li><a class="dropdown-item" href="giaodien.html">OPPO</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Apple</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Xiaomi</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Samsung</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Tất cả sản phẩm</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Khuyến mãi</a></li>
+                            <li><a class="dropdown-item" href="#">Nổi bật</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">GIỚI THIỆU</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="gioithieu.html">Về TechMobile</a></li>
+                            <li><a class="dropdown-item" href="gioithieu.html">Chính sách & bảo hành</a></li>
+                            <li><a class="dropdown-item" href="gioithieu.html">Hỗ trợ khách hàng</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <input id="timKiem" class="ms-auto rounded ps-2" placeholder="Tìm kiếm...">
+                <button class="btn btn-dark fa fa-search ms-1" type="submit" onclick="thongBao()"></button>
+                <button class="btn btn-dark fa fa-shopping-cart ms-3" onclick="ToiGioHang()"></button>
+            </div>
+    </nav>
+    <div id="banner">
+        <div class="wrapper">
+            <img src="Images/banner01.jpg">
+            <img src="Images/banner02.jpg">
+            <img src="Images/banner03.jpg">
+            <img src="Images/banner04.jpg">
+        </div>
+    </div>
+    <div id="noi-bat" class="p-5 rounded">
+        <h2 class="text-center" style="color: #28dfff;">Sản phẩm nổi bật</h2>
+        <ul id="brand" class="nav nav-pills mb-3 justify-content-center" role="tablist">
+            <li class="nav-item">
+                <a class="nav-link active me-4" ata-bs-toggle="pill" data-bs-toggle="tab"
+                   data-bs-target="#brand-card-oppo" type="button" role="tab" aria-selected="true">Oppo</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link me-4" data-bs-toggle="pill" data-bs-target="#brand-card-samsung"
+                   type="button" role="tab" aria-selected="false">Samsung</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link me-4" data-bs-toggle="pill" data-bs-target="#brand-card-xiaomi"
+                   type="button" role="tab" aria-selected="false">Xiaomi</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link " data-bs-toggle="pill" data-bs-target="#brand-card-apple"
+                   type="button" role="tab" aria-selected="false">Apple</a>
+            </li>
+        </ul>
+        <div class="tab-content">
+            <div class="tab-pane fade" id="brand-card-apple">
+                <div class="row row-cols-4">
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img-top mx-auto p-2" src="Images/iphone-16-pro.png">
+                            <h5 class="card-title mx-auto">iPhone 16 Pro</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                26.100.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img-top mx-auto p-2" src="Images/iphone-15-plus.png">
+                            <h5 class="card-title mx-auto">iPhone 15 Plus</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                22.200.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img-top mx-auto p-2" src="Images/iphone-14.png">
+                            <h5 class="card-title mx-auto">iPhone 14 Plus</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                14.900.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img-top mx-auto p-2" src="Images/iphone-13.png">
+                            <h5 class="card-title mx-auto">iPhone 13</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                13.300.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="brand-card-samsung">
+                <div class="row row-cols-4">
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/samsung-galaxy-s25-ultra.PNG">
+                            <h5 class="card-title mx-auto">Samsung Galaxy S25 Ultra</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                25.990.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/samsung-galaxy-s25-plus.PNG">
+                            <h5 class="card-title mx-auto">Samsung Galaxy S25 Plus</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                25.290.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/samsung-galaxy-s23-plus.PNG">
+                            <h5 class="card-title mx-auto">Samsung Galaxy S23 Plus</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                14.590.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/samsung-galaxy-a55.PNG">
+                            <h5 class="card-title mx-auto">Samsung Galaxy A55</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                11.090.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="brand-card-xiaomi">
+                <div class="row row-cols-4">
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/xiaomi-4t-pro.PNG">
+                            <h5 class="card-title mx-auto">Xiaomi 4T Pro</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                15.990.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/xiaomi-15.PNG">
+                            <h5 class="card-title mx-auto">Xiaomi 15</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                24.990.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/xiaomi-15-ultra.PNG">
+                            <h5 class="card-title mx-auto">Xiaomi 15 Ultra</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                32.990.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/xiaomi-redmi-a3.PNG">
+                            <h5 class="card-title mx-auto">Xiaomi Redmi A3</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                2.390.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade show active" id="brand-card-oppo">
+                <div class="row row-cols-4">
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/oppo-reno13-pro.PNG">
+                            <h5 class="card-title mx-auto">OPPO Reno13 Pro</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                18.490.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/oppo-find-x8.PNG">
+                            <h5 class="card-title mx-auto">OPPO Find X8</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                21.990.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/oppo-reno12.PNG">
+                            <h5 class="card-title mx-auto">OPPO Reno12</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                11.990.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img class="card-img mx-auto p-2" src="Images/oppo-find-x8-pro.PNG">
+                            <h5 class="card-title mx-auto">OPPO Find X8 Pro</h5>
+                            <h4 class="card-text mx-auto mt-2 text-success">
+                                29.990.000 VND</h3>
+                                <button onclick="window.location.href='chitietsanpham.html'">Tìm hiểu thêm</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="khuyen-mai" class="p-5 rounded">
+        <h2 class="text-center" style="color: rgb(253, 255, 122);">Sản phẩm đang khuyến mãi</h2>
+        <div class="row row-cols-4">
+            <div class="col">
+                <div class="card">
+                    <img class="card-img mx-auto p-2" src="Images/oppo-a60.PNG">
+                    <h5 class="card-title mx-auto">OPPO A60</h5>
+                    <h5 class="card-text mx-auto mt-2 mb-0 text-decoration-line-through" style="color: gray;">
+                        5.490.000
+                        VND
+                    </h5>
+                    <h4 class="card-text mx-auto mt-1" style="color: rgb(255, 0, 170);">
+                        <i class='fas fa-fire-alt text-danger'></i> 4.999.999 VND</h3>
+                        <button onclick="window.location.href='chitietsanpham.html'">Mua ngay!!!</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img class="card-img mx-auto p-2" src="Images/xiaomi-redmi-note-14.PNG">
+                    <h5 class="card-title mx-auto">Xiaomi Redmi Note 14</h5>
+                    <h5 class="card-text mx-auto mt-2 mb-0 text-decoration-line-through" style="color: gray;">
+                        5.490.000
+                        VND
+                    </h5>
+                    <h4 class="card-text mx-auto mt-2" style="color: rgb(255, 0, 170);">
+                        <i class='fas fa-fire-alt text-danger'></i> 4.999.999 VND</h4>
+                        <button onclick="window.location.href='chitietsanpham.html'">Mua ngay!!!</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img class="card-img mx-auto p-2" src="Images/samsung-galaxy-a06.PNG">
+                    <h5 class="card-title mx-auto">Samsung Galaxy A06</h5>
+                    <h5 class="card-text mx-auto mt-2 mb-0 text-decoration-line-through" style="color: gray;">
+                        3.190.000
+                        VND
+                    </h5>
+                    <h4 class="card-text mx-auto mt-2" style="color: rgb(255, 0, 170);">
+                        <i class='fas fa-fire-alt text-danger'></i> 2.699.999 VND</h3>
+                        <button onclick="window.location.href='chitietsanpham.html'">Mua ngay!!!</button>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img class="card-img mx-auto p-2" src="Images/Iphone-12-pro.PNG">
+                    <h5 class="card-title mx-auto">iPhone 13</h5>
+                    <h5 class="card-text mx-auto mt-2 mb-0 text-decoration-line-through" style="color: gray;">
+                        8.690.000
+                        VND
+                    </h5>
+                    <h4 class="card-text mx-auto mt-2" style="color: rgb(255, 0, 170);">
+                        <i class='fas fa-fire-alt text-danger'></i> 7.999.999 VND</h4>
+                        <button onclick="window.location.href='chitietsanpham.html'">Mua ngay!!!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="ho-tro" class="p-5 rounded">
+        <h1 class="text-center">
+            Bộ phận hỗ trợ</h2>
+            <div id="chuc-nang">
+                <div class="row row-cols-4">
+                    <div class="col">
+                        <div class="card">
+                            <i class="fa-regular fa-user"></i>
+                            <h3 class="mx-auto">Chăm sóc khách hàng</h3>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <i class="fa-solid fa-shield"></i>
+                            <h3 class="mx-auto">Dịch vụ bảo hành</h3>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <i class="fa-solid fa-bars"></i>
+                            <h3 class="mx-auto">Hướng dẫn sử dụng</h3>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <i class="fa-solid fa-comments"></i>
+                            <h3 class="mx-auto">Câu hỏi thường gặp</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <div id="footer" class="mt-3">
+        <div class="row">
+            <div id="lien-he" class="col-md-4">
+                <h3>Liên hệ:</h3>
+                <p>- Địa chỉ: 140 Đ. Lê Trọng Tấn, Tây Thạnh, Tân Phú, Hồ Chí Minh</p>
+                <p>- Điện thoại: 0849.000.000</p>
+                <p>- Email: nhoan******@gmail.com</p>
+            </div>
+            <div id="cs-dv" class="col-md-4 ms-4">
+                <h3>Chính sách & dịch vụ</h3>
+                <a href="#" class="text-light">- Chính sách bảo hành</a><br>
+                <a href="#" class="text-light">- Đổi trả & hoàn tiền</a><br>
+                <a href="#" class="text-light">- Lịch sử mua hàng</a>
+            </div>
+            <div id="mxh" class="col-md-3">
+                <h3>Mạng xã hội</h3>
+                <p>- Theo dõi mạng xã hội của chúng tôi để có được thông tin mới nhất về các sản phẩm.</p>
+                <a class="me-4" href="#"><i class="fab fa-facebook-f" style="font-size: 30px;"></i></a>
+                <a class="me-4" href="#"><i class="fa-brands fa-instagram" style="font-size: 30px;"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube" style="font-size: 30px;"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-3 text-light" style="padding-top: 50px;">
+            © 2025 TechMobile. Tất cả quyền được bảo lưu.
+        </div>
+    </div>
+    <script>
+        function thongBao() {
+            alert("Tính năng sẽ được thêm vào sau!!!")
+            document.getElementById("timKiem").value = "";
+        }
+
+        function ToiGioHang() {
+            window.location.href = 'giohang.html';
+        }
+
+    </script>
+</body>
+</html>

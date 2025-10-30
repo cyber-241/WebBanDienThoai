@@ -1,0 +1,128 @@
+﻿body {
+    background-color: #f8f9fa;
+}
+
+.product-image {
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.thumbnail {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    .thumbnail:hover,
+    .thumbnail.active {
+        border: 3px solid #007bff;
+        transform: scale(1.05);
+    }
+
+.price {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #dc3545;
+}
+
+.original-price {
+    text-decoration: line-through;
+    color: #6c757d;
+    font-size: 1.2rem;
+}
+
+.color-option {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid #dee2e6;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    .color-option:hover,
+    .color-option.active {
+        border-color: #007bff;
+        transform: scale(1.1);
+    }
+
+.storage-option {
+    border: 2px solid #dee2e6;
+    border-radius: 8px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    .storage-option:hover,
+    .storage-option.active {
+        border-color: #007bff;
+        background-color: #e7f3ff;
+    }
+
+.quantity-btn {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #dee2e6;
+    background: white;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+    .quantity-btn:hover {
+        background-color: #f8f9fa;
+    }
+
+.quantity-input {
+    width: 60px;
+    text-align: center;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+}
+
+.stars {
+    color: #ffc107;
+}
+
+.review-card {
+    border-left: 4px solid #007bff;
+}
+
+.spec-table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #007bff, #0056b3);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+
+.btn-outline-primary {
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(45deg, #007bff, #0056b3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}

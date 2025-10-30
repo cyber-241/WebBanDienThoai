@@ -1,0 +1,17 @@
+﻿.hero-section {
+    background: linear-gradient(135deg, #464866);
+    color: white;
+    padding: 100px 0;
+}
+
+.section-padding {
+    padding: 60px 0;
+}
+
+.review-card {
+    transition: transform 0.2s;
+}
+
+    .review-card:hover {
+        transform: translateY(-5px);
+    }

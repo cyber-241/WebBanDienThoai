@@ -1,0 +1,33 @@
+/*---MENU---*/
+#menu {
+    height: 50px;
+    width: 100%;
+    background-color: #25274D;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+#menu a {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: none;
+}
+
+#menu .dropdown-item {
+    color: #1F2833;
+}
+
+#menu input::placeholder {
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+#logo {
+    font-family: fantasy;
+    color: #2E9CCA;
+    font-size: 30px;
+}
+/*---MENU---*/

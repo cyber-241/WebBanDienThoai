@@ -1,0 +1,49 @@
+/*---Sản phẩm nổi bật---*/
+#noi-bat {
+    background-color: #1F2833;
+    margin-top: -250px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 800px;
+}
+
+[id*="brand-card"] div {
+    padding-top: 30px;
+    padding-bottom: 30px;    
+}
+
+[id*="brand-card"] img {
+    width: 280px;
+    height: 350px;
+    object-fit: cover;
+}
+
+[id*="brand-card"] button {
+    border: none;
+    background-color: #007BFF;
+    color: white;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 8px 0 8px 0;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 80%;
+}
+
+.nav-pills {
+    --bs-nav-pills-border-radius: 0;
+    --bs-nav-pills-link-active-color: orange;
+    --bs-nav-pills-link-active-bg: none;
+}
+
+.nav-link {
+    font-size: 18px;
+    color: white;
+    border-bottom: 2px solid;
+}
+
+.nav-link:hover {
+    color: orange;
+}
+
+/*---Sản phẩm nổi bật---*/

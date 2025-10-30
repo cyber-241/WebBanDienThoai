@@ -1,0 +1,290 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechMobile - Điện Thoại Chính Hãng</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/Hearder.css">
+    <link rel="stylesheet" href="css/Footer.css">
+    <link rel="stylesheet" href="css/gioithieu.css">
+
+</head>
+<body>
+    <nav id="menu" class="navbar navbar-expand">
+        <div class="container-fluid">
+            <div id="logo">TechMobile</div>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active ms-5" aria-current="true" href="index.html">TRANG CHỦ</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">SẢN PHẨM</a>
+                        <ul class="dropdown-menu ">
+                            <li><a class="dropdown-item" href="giaodien.html">OPPO</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Apple</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Xiaomi</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Samsung</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Tất cả sản phẩm</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Khuyến mãi</a></li>
+                            <li><a class="dropdown-item" href="#">Nổi bật</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">GIỚI THIỆU</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="gioithieu.html">Về TechMobile</a></li>
+                            <li><a class="dropdown-item" href="gioithieu.html">Chính sách & bảo hành</a></li>
+                            <li><a class="dropdown-item" href="gioithieu.html">Hỗ trợ khách hàng</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <input id="timKiem" class="ms-auto rounded ps-2" placeholder="Tìm kiếm...">
+                <button class="btn btn-dark fa fa-search ms-1" type="submit" onclick="thongBao()"></button>
+                <button class="btn btn-dark fa fa-shopping-cart ms-3" onclick="ToiGioHang()"></button>
+            </div>
+    </nav>
+    <section id="home" class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-4" style="color: rgb(5, 199, 220);">TechMobile</h1>
+                    <p class="lead mb-4 fw-bold">
+                        Chúng tôi cung cấp những sản phẩm điện thoại chất lượng cao với giá cả phải chăng.
+                        <br>
+                        Trải nghiệm công nghệ hiện đại ngay hôm nay!
+                    </p>
+                    <a href="giaodien.html" class="btn btn-light btn-lg px-4">
+                        <i class="fas fa-search me-2"></i>Khám Phá Ngay
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="text-center">
+                        <img src="Images/hinhnen.png" class="img-fluid mb-3" style="max-width: 80%; height: auto; border-radius: 12px;">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Về Chúng Tôi</h2>
+                    <p class="mb-3 text-justify" style="text-align: justify;">
+                        TechMobile được thành lập vào năm 2010 với sứ mệnh cung cấp những sản phẩm
+                        công nghệ chất lượng cao cho khách hàng. Từ những thương hiệu nổi tiếng như Apple, Samsung, Xiaomi đến OPPO,
+                        tất cả đều có mặt tại đây. Chúng tôi luôn đặt sự hài lòng của
+                        khách hàng lên hàng đầu và cam kết mang đến trải nghiệm mua sắm tuyệt vời.
+                    </p>
+                    <p>
+                        Với đội ngũ nhân viên nhiệt tình và chuyên nghiệp, chúng tôi tự hào là điểm
+                        đến tin cậy cho mọi nhu cầu công nghệ của bạn.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="text-center fw-bold mb-5">Câu Hỏi Thường Gặp</h2>
+
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Cửa hàng có chính sách đổi trả không?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Vâng, chúng tôi có chính sách đổi trả trong vòng 30 ngày kể từ ngày mua hàng.
+                                    Sản phẩm phải còn nguyên tem, nhãn và hóa đơn mua hàng để được áp dụng chính sách đổi trả.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Tôi có lo ngại về vận chuyển, sản phẩm có bị hỏng không?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Để đảm bảo vận chuyển an toàn, TechMobile sử dụng dịch vụ chuyển phát nhanh của ViettelPost.
+                                    Chúng tôi chịu hoàn toàn trách nhiệm đối với bất kì rủi ro nào trong quá trình vận chuyển.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Cửa hàng có hỗ trợ COD không?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Có, chúng tôi hỗ trợ giao hàng và thanh toán khi nhận hàng (COD) trên toàn quốc.
+                                    Quý khách vui lòng kiểm tra hàng trước khi thanh toán.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Làm thế nào để theo dõi đơn hàng?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sau khi đặt hàng thành công, bạn sẽ nhận được email xác nhận kèm mã đơn hàng.
+                                    Bạn có thể sử dụng mã này để theo dõi trạng thái đơn hàng trên website của chúng tôi.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Tôi có thể hủy đơn hàng sau khi đã đặt không?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Bạn có thể hủy đơn hàng trong vòng 24 giờ sau khi đặt hàng.
+                                    Sau thời gian này, vui lòng liên hệ với bộ phận chăm sóc khách hàng để được hỗ trợ tốt nhất.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="h5 text-warning">
+                    <i class="fas fa-star"></i>
+                    Đánh giá chung: <span>4.00</span>
+                    (<span>3</span> đánh giá)
+                </div>
+            </div>
+
+            <!-- Reviews Grid -->
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card review-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h6 class="card-title mb-0">Nguyễn Văn An</h6>
+                                <small class="text-muted">28 tuổi</small>
+                            </div>
+                            <p class="card-text">Cửa hàng có nhiều lựa chọn, nhân viên tư vấn nhiệt tình!</p>
+                            <div class="text-warning">
+                                <span>5/5</span>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card review-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h6 class="card-title mb-0">Trần Thị Bích</h6>
+                                <small class="text-muted">32 tuổi</small>
+                            </div>
+                            <p class="card-text">Sản phẩm tốt, giá cả hợp lý. Giao hàng nhanh chóng.</p>
+                            <div class="text-warning">
+                                <span>4/5</span>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card review-card h-100 shadow-sm">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h6 class="card-title mb-0">Lê Văn Cương</h6>
+                                <small class="text-muted">22 tuổi</small>
+                            </div>
+                            <p class="card-text">Dịch vụ sau bán hàng cần cải thiện thêm.</p>
+                            <div class="text-warning">
+                                <span>3/5</span>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <div id="footer" class="mt-3">
+        <div class="row">
+            <div id="lien-he" class="col-md-4">
+                <h3>Liên hệ:</h3>
+                <p>- Địa chỉ: 140 Đ. Lê Trọng Tấn, Tây Thạnh, Tân Phú, Hồ Chí Minh</p>
+                <p>- Điện thoại: 0849.000.000</p>
+                <p>- Email: nhoan******@gmail.com</p>
+            </div>
+            <div id="cs-dv" class="col-md-4 ms-4">
+                <h3>Chính sách & dịch vụ</h3>
+                <a href="#" class="text-light">- Chính sách bảo hành</a><br>
+                <a href="#" class="text-light">- Đổi trả & hoàn tiền</a><br>
+                <a href="#" class="text-light">- Lịch sử mua hàng</a>
+            </div>
+            <div id="mxh" class="col-md-3">
+                <h3>Mạng xã hội</h3>
+                <p>- Theo dõi mạng xã hội của chúng tôi để có được thông tin mới nhất về các sản phẩm.</p>
+                <a class="me-4" href="#"><i class="fab fa-facebook-f" style="font-size: 30px;"></i></a>
+                <a class="me-4" href="#"><i class="fa-brands fa-instagram" style="font-size: 30px;"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube" style="font-size: 30px;"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-3 text-light" style="padding-top: 50px;">
+            © 2025 TechMobile. Tất cả quyền được bảo lưu.
+        </div>
+    </div>
+
+    <script>
+        function ToiGioHang() {
+            window.location.href = 'giohang.html';
+        }
+    </script>
+</body>
+</html>
+

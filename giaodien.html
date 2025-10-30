@@ -1,0 +1,422 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 16 Pro - TechMobile</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/Hearder.css">
+    <link rel="stylesheet" href="css/Footer.css">
+    <link rel="stylesheet" href="css/giaodien.css">
+</head>
+
+<body>
+    <nav id="menu" class="navbar navbar-expand">
+        <div class="container-fluid">
+            <div id="logo">TechMobile</div>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active ms-5" aria-current="true" href="index.html">
+                            TRANG CHỦ
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">SẢN PHẨM</a>
+                        <ul class="dropdown-menu ">
+                            <li><a class="dropdown-item" href="giaodien.html">OPPO</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Apple</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Xiaomi</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Samsung</a></li>
+                            <li><a class="dropdown-item" href="giaodien.html">Tất cả sản phẩm</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Khuyến mãi</a></li>
+                            <li><a class="dropdown-item" href="#">Nổi bật</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">GIỚI THIỆU</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="gioithieu.html">Về TechMobile</a></li>
+                            <li><a class="dropdown-item" href="gioithieu.html">Chính sách & bảo hành</a></li>
+                            <li><a class="dropdown-item" href="gioithieu.html">Hỗ trợ khách hàng</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <input id="timKiem" class="ms-auto rounded ps-2" placeholder="Tìm kiếm...">
+                <button class="btn btn-dark fa fa-search ms-1" type="submit" onclick="thongBao()"></button>
+                <button class="btn btn-dark fa fa-shopping-cart ms-3" onclick="ToiGioHang()"></button>
+            </div>
+        </div>
+    </nav>
+    <div class="mt-3"></div>
+
+    <div class="container my-5">
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#" class="text-decoration-none">Trang chủ</a></li>
+                <li class="breadcrumb-item"><a href="#" class="text-decoration-none">Điện thoại</a></li>
+                <li class="breadcrumb-item"><a href="#" class="text-decoration-none">Apple</a></li>
+                <li class="breadcrumb-item active">iPhone 16 Pro</li>
+            </ol>
+        </nav>
+
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="text-center">
+                    <img id="mainImage"
+                         src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/42/329143/iphone-16-pro-titan-trang-1-638638981055641372-750x500.jpg"
+                         class="img-fluid product-image mb-3" style="max-height: 500px;">
+                </div>
+                <div class="row g-2">
+                    <div class="col-3">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/42/329143/iphone-16-pro-titan-trang-1-638638981055641372-750x500.jpg"
+                             class="img-fluid thumbnail active" onclick="changeImage(this.src)">
+                    </div>
+                    <div class="col-3">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/42/329143/iphone-16-pro-titan-trang-2-638638981064098495-750x500.jpg"
+                             class="img-fluid thumbnail" onclick="changeImage(this.src)">
+                    </div>
+                    <div class="col-3">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/42/329143/iphone-16-pro-titan-trang-3-638638981069875291-750x500.jpg"
+                             class="img-fluid thumbnail" onclick="changeImage(this.src)">
+                    </div>
+                    <div class="col-3">
+                        <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/42/329143/iphone-16-pro-titan-trang-4-638638981076151970-750x500.jpg"
+                             class="img-fluid thumbnail" onclick="changeImage(this.src)">
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="bg-white p-4 rounded-4 shadow-sm">
+                    <h1 class="h2 mb-3">iPhone 16 Pro</h1>
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="stars me-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="text-muted">(4.5/5 - 128 đánh giá)</span>
+                    </div>
+                    <div class="mb-4">
+                        <div class="price">26.990.000 VNĐ</div>
+                        <div class="original-price">29.990.000 VNĐ</div>
+                        <span class="badge bg-danger">Giảm 10%</span>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-bold">Màu sắc:</label>
+                        <div class="d-flex gap-2">
+                            <div class="color-option active" style="background-color: #2c2c2c;"
+                                 onclick="selectColor(this)" data-color="Đen Titan"></div>
+                            <div class="color-option" style="background-color: #f5f5dc;" onclick="selectColor(this)"
+                                 data-color="Titan Tự Nhiên"></div>
+                            <div class="color-option" style="background-color: #e6e6fa;" onclick="selectColor(this)"
+                                 data-color="Titan Trắng"></div>
+                            <div class="color-option" style="background-color: #d2b48c;" onclick="selectColor(this)"
+                                 data-color="Titan Sa Mạc"></div>
+                        </div>
+                        <small class="text-muted d-block mt-1">
+                            Đã chọn: <span id="selectedColor">
+                                Đen Titan
+                            </span>
+                        </small>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-bold">Dung lượng:</label>
+                        <div class="row g-2">
+                            <div class="col-4">
+                                <div class="storage-option active text-center"
+                                     onclick="selectStorage(this, '26.990.000')" data-storage="128GB">
+                                    <div class="fw-bold">128GB</div>
+                                    <small class="text-muted">26.990.000đ</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="storage-option text-center" onclick="selectStorage(this, '29.990.000')"
+                                     data-storage="256GB">
+                                    <div class="fw-bold">256GB</div>
+                                    <small class="text-muted">29.990.000đ</small>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="storage-option text-center" onclick="selectStorage(this, '34.990.000')"
+                                     data-storage="512GB">
+                                    <div class="fw-bold">512GB</div>
+                                    <small class="text-muted">34.990.000đ</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-bold">Số lượng:</label>
+                        <div class="d-flex align-items-center gap-2">
+                            <div class="quantity-btn" onclick="changeQuantity(-1)">
+                                <i class="fas fa-minus"></i>
+                            </div>
+                            <input type="number" id="quantity" class="quantity-input" value="1" min="1" max="10">
+                            <div class="quantity-btn" onclick="changeQuantity(1)">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 mb-4">
+                        <button class="btn btn-primary btn-lg" onclick="addToCart()">
+                            <i class="fas fa-shopping-cart me-2"></i>Thêm vào giỏ hàng
+                        </button>
+                        <button class="btn btn-outline-primary btn-lg" onclick="buyNow()">
+                            <i class="fas fa-bolt me-2"></i>Mua ngay
+                        </button>
+                    </div>
+
+                    <div class="border-top pt-3">
+                        <div class="row text-center">
+                            <div class="col-4">
+                                <i class="fas fa-shipping-fast text-primary mb-2" style="font-size: 1.5rem;"></i>
+                                <div class="small">Miễn phí vận chuyển</div>
+                            </div>
+                            <div class="col-4">
+                                <i class="fas fa-shield-alt text-success mb-2" style="font-size: 1.5rem;"></i>
+                                <div class="small">Bảo hành 12 tháng</div>
+                            </div>
+                            <div class="col-4">
+                                <i class="fas fa-undo text-warning mb-2" style="font-size: 1.5rem;"></i>
+                                <div class="small">Đổi trả 7 ngày</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="bg-white rounded-4 shadow-sm">
+                    <ul class="nav nav-tabs border-0 p-3" id="productTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active fw-bold" id="specs-tab" data-bs-toggle="tab"
+                                    data-bs-target="#specs" type="button" role="tab">
+                                Thông số kỹ thuật
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link fw-bold" id="description-tab" data-bs-toggle="tab"
+                                    data-bs-target="#description" type="button" role="tab">
+                                Mô tả sản phẩm
+                            </button>
+                        </li>
+                    </ul>
+
+                    <div class="tab-content p-4" id="productTabsContent">
+                        <div class="tab-pane fade show active" id="specs" role="tabpanel">
+                            <table class="table table-striped spec-table">
+                                <tbody>
+                                    <tr>
+                                        <th style="width: 30%;">Màn hình</th>
+                                        <td>6.3" Super Retina XDR OLED, 2556 x 1179 pixels</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Chip xử lý</th>
+                                        <td>Apple A18 Pro Bionic</td>
+                                    </tr>
+                                    <tr>
+                                        <th>RAM</th>
+                                        <td>8GB</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Bộ nhớ trong</th>
+                                        <td>128GB / 256GB / 512GB / 1TB</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Camera sau</th>
+                                        <td>Camera chính 48MP, Ultra Wide 12MP, Telephoto 12MP</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Camera trước</th>
+                                        <td>12MP TrueDepth</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Pin</th>
+                                        <td>3274 mAh, sạc nhanh 25W, sạc không dây 15W</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Hệ điều hành</th>
+                                        <td>iOS 18</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Kết nối</th>
+                                        <td>5G, WiFi 6E, Bluetooth 5.3</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Kích thước</th>
+                                        <td>146.6 x 70.6 x 8.25 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Trọng lượng</th>
+                                        <td>199g</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="tab-pane fade" id="description" role="tabpanel">
+                            <div class="row">
+                                <div class="col-md-8">
+                                    <h4 class="mb-3">iPhone 16 Pro - Titanium. Mạnh mẽ. Chuyên nghiệp.</h4>
+
+                                    <p class="lead">
+                                        iPhone 16 Pro mang đến sự đột phá về hiệu năng với chip A18 Pro mới
+                                        nhất, hệ thống camera Pro tiên tiến và thiết kế Titanium cao cấp.
+                                    </p>
+
+                                    <h5 class="mt-4 mb-3">Điểm nổi bật:</h5>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item border-0 px-0">
+                                            <i class="fas fa-check text-success me-2"></i>
+                                            Chip A18 Pro với Neural Engine 16-core, hiệu năng vượt trội
+                                        </li>
+                                        <li class="list-group-item border-0 px-0">
+                                            <i class="fas fa-check text-success me-2"></i>
+                                            Hệ thống camera Pro 48MP với zoom quang học 5x
+                                        </li>
+                                        <li class="list-group-item border-0 px-0">
+                                            <i class="fas fa-check text-success me-2"></i>
+                                            Màn hình Super Retina XDR 6.3" với ProMotion 120Hz
+                                        </li>
+                                        <li class="list-group-item border-0 px-0">
+                                            <i class="fas fa-check text-success me-2"></i>
+                                            Thiết kế Titanium bền bỉ, nhẹ hơn 19g so với thế hệ trước
+                                        </li>
+                                        <li class="list-group-item border-0 px-0">
+                                            <i class="fas fa-check text-success me-2"></i>
+                                            Hỗ trợ 5G, WiFi 6E và sạc nhanh 25W
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="text-center">
+                                        <div class="feature-icon mx-auto">
+                                            <i class="fas fa-mobile-alt"></i>
+                                        </div>
+                                        <h6>Thiết kế cao cấp</h6>
+                                        <p class="small text-muted">Khung Titanium bền bỉ, sang trọng</p>
+                                    </div>
+
+                                    <div class="text-center mt-4">
+                                        <div class="feature-icon mx-auto">
+                                            <i class="fas fa-camera"></i>
+                                        </div>
+                                        <h6>Camera chuyên nghiệp</h6>
+                                        <p class="small text-muted">Hệ thống camera Pro 48MP tiên tiến</p>
+                                    </div>
+
+                                    <div class="text-center mt-4">
+                                        <div class="feature-icon mx-auto">
+                                            <i class="fas fa-microchip"></i>
+                                        </div>
+                                        <h6>Hiệu năng mạnh mẽ</h6>
+                                        <p class="small text-muted">Chip A18 Pro siêu nhanh</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3 class="mb-4">Sản phẩm liên quan</h3>
+                <div class="row">
+                    <div class="col-md-3 mb-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_9_16_638304529811071921_iphone-15-plus-hong-1.jpg"
+                                 class="card-img-top">
+                            <div class="card-body text-center">
+                                <h6 class="card-title">iPhone 15 Plus</h6>
+                                <div class="text-danger fw-bold">22.200.000 VNĐ</div>
+                                <button class="btn btn-outline-primary btn-sm mt-2">Xem chi tiết</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2022_11_30_638054170881553427_ip-14-plus-xanh-1.jpg"
+                                 class="card-img-top">
+                            <div class="card-body text-center">
+                                <h6 class="card-title">iPhone 14 Plus</h6>
+                                <div class="text-danger fw-bold">14.900.000 VNĐ</div>
+                                <button class="btn btn-outline-primary btn-sm mt-2">Xem chi tiết</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/iphone_16_plus_pink_9ea3233dfe.png"
+                                 class="card-img-top">
+                            <div class="card-body text-center">
+                                <h6 class="card-title">iPhone 13</h6>
+                                <div class="text-danger fw-bold">13.300.000 VNĐ</div>
+                                <button class="btn btn-outline-primary btn-sm mt-2">Xem chi tiết</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="https://cdn2.fptshop.com.vn/unsafe/750x0/filters:format(webp):quality(75)/iphone_16_white_9eac5c03e3.png"
+                                 class="card-img-top">
+                            <div class="card-body text-center">
+                                <h6 class="card-title">iPhone 16</h6>
+                                <div class="text-danger fw-bold">22.990.000 VNĐ</div>
+                                <button class="btn btn-outline-primary btn-sm mt-2">Xem chi tiết</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="footer" class="mt-3">
+        <div class="row">
+            <div id="lien-he" class="col-md-4">
+                <h3>Liên hệ:</h3>
+                <p>- Địa chỉ: 140 Đ. Lê Trọng Tấn, Tây Thạnh, Tân Phú, Hồ Chí Minh</p>
+                <p>- Điện thoại: 0849.000.000</p>
+                <p>- Email: nhoan******@gmail.com</p>
+            </div>
+            <div id="cs-dv" class="col-md-4 ms-4">
+                <h3>Chính sách & dịch vụ</h3>
+                <a href="#" class="text-light">- Chính sách bảo hành</a><br>
+                <a href="#" class="text-light">- Đổi trả & hoàn tiền</a><br>
+                <a href="#" class="text-light">- Lịch sử mua hàng</a>
+            </div>
+            <div id="mxh" class="col-md-3">
+                <h3>Mạng xã hội</h3>
+                <p>- Theo dõi mạng xã hội của chúng tôi để có được thông tin mới nhất về các sản phẩm.</p>
+                <a class="me-4" href="#"><i class="fab fa-facebook-f" style="font-size: 30px;"></i></a>
+                <a class="me-4" href="#"><i class="fa-brands fa-instagram" style="font-size: 30px;"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube" style="font-size: 30px;"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-3 text-light" style="padding-top: 50px;">
+            © 2025 TechMobile. Tất cả quyền được bảo lưu.
+        </div>
+    </div>
+
+    <script src="js/giaodien.js"></script>
+</body>
+</html>
